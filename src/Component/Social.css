@@ -1,0 +1,328 @@
+.social-page {
+  width: 100%;
+}
+
+/* HERO 
+.social-hero {
+  min-height: 70vh;
+  padding: 100px 10%;
+  background: #0f172a;
+  color: #fff;
+}*/
+
+.social-hero {
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Overlay layer */
+
+
+.social-hero p {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  font-size: 26px;
+  font-weight: 500;
+  text-align: center;
+  
+  /* Text ko image ke bottom se 40px upar fix karne ke liye */
+  margin-bottom: 0px; 
+  padding: 0 20px;
+    font-family:  Lexend, sans-serif;
+  /* Ek line mein rakhne ke liye */
+  white-space: nowrap;
+  
+  /* Visibility ke liye shadow */
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+/* Neeche wale section ka gap hatane ke liye */
+.social-hero + section, 
+.social-hero + div {
+    margin-top: 0 !important;
+}
+/* ================= SOCIAL ROLES SECTION ================= */
+
+.social-section {
+  padding: 90px 10%;
+  background: #ffffff;
+}
+
+/* Header */
+.social-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.social-header h2 {
+  /* font-size: 40px;
+  font-weight: 700;
+  color: #1e3a8a; */
+  margin-bottom: 12px;
+   font-weight: 700;
+  
+  font-size: 2.5rem;
+  color: #5D0F36;
+ font-family: satoshi, sans-serif;
+  font-style: normal;
+}
+
+.social-header p {
+  font-size: 16px;
+  /* color: #555; */
+  max-width: 650px;
+  margin: 0 auto;
+   
+    /* font-size: 18px; */
+  /* color: #555; */
+  line-height: 1.6;
+  font-family: "Poppins", "Roboto", "Open Sans", sans-serif;
+  color: #111; 
+}
+
+
+@media (max-width: 768px) {
+    .it-overlay-text, .social-hero p {
+        /* 1. Line break hone dein taaki text chhupne ke bajaye niche aa jaye */
+        white-space: normal; 
+        
+        /* 2. Font size chota karein screen ke hisaab se */
+        font-size: 18px; 
+        
+        /* 3. Text ko side se chipakne se rokein */
+        width: 90%; 
+        padding: 0 10px;
+        
+        /* 4. Lines ke beech thoda gap dein */
+        line-height: 1.5; 
+        
+        /* 5. Positioning: Agar text bahut upar/niche hai toh ise adjust karein */
+        margin-bottom: 30px; 
+    }
+
+    .it-hero, .social-hero {
+        /* Mobile par image ki height thodi kam kar sakte hain behtar look ke liye */
+        height: 50vh !important; 
+        display: flex;
+        justify-content: flex-end; /* Text ko hamesha bottom mein rakhega */
+        align-items: center;
+    }
+}
+
+/* 📱 Bilkul chote phones ke liye (iPhone SE etc.) */
+@media (max-width: 480px) {
+    .it-overlay-text, .social-hero p {
+        font-size: 16px;
+    }
+}
+/* ================= GRID ================= */
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* ================= CARD ================= */
+
+.role-card {
+  background: #ffffff;
+  padding: 30px 24px;
+  border-radius: 18px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.role-card img {
+  width: 300px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.role-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+   /* color: #111;  */
+  /* color: #5D0F36; */
+}
+
+.role-card p {
+  font-size: 18px;
+  /* color: #555; */
+  line-height: 1.6;
+  font-family: "Poppins", "Roboto", "Open Sans", sans-serif;
+  color: #111; 
+
+
+}
+
+/* Hover effect */
+.role-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+/* ================= HOW WE WORK SECTION ================= */
+
+.how-worker{
+  padding: 60px 8%;
+  background-color: #fff;
+}
+
+.how-worker .social-header {
+  text-align: center;
+  margin-bottom: 80px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.how-worker .social-header h2 {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.how-worker .social-header p {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Row layout */
+.work-row {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  margin-bottom: 90px;
+}
+
+.work-row.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Image */
+.work-img {
+  flex: 1;
+}
+
+.work-img img {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.08);
+}
+
+/* Content */
+.work-content {
+  flex: 1;
+  margin-top: -20px;
+}
+
+.work-content span {
+  font-size: 56px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.08);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.work-content h3 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+   margin-top: -10px;
+    color: #193b6a;
+    font-family: "Montserrat", sans-serif;;
+}
+
+.work-content p {
+ font-size: 18px;
+  /* color: #555; */
+  line-height: 1.6;
+  font-family: "Poppins", "Roboto", "Open Sans", sans-serif;
+  color: #111; 
+  max-width: 480px;
+  margin-bottom: 20px;
+   margin-top: 8px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+  .work-row {
+    gap: 50px;
+  }
+
+  .work-content span {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+  .how-worker {
+    padding: 70px 6%;
+  }
+
+  .work-row,
+  .work-row.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .work-content p {
+    max-width: 100%;
+  }
+
+  .work-row {
+    margin-bottom: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  .how-worker .social-header h2 {
+    font-size: 30px;
+  }
+
+  .work-content h3 {
+    font-size: 22px;
+  }
+
+  .work-content span {
+    font-size: 42px;
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .social-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .social-hero h1 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 600px) {
+  .social-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .social-hero {
+    height: 70vh;
+  }
+
+  .social-hero h1 {
+    font-size: 32px;
+  }
+
+  .social-hero p {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,116 @@
+.project-section {
+  padding: 80px 0;
+  background: #F8F9FA;
+}
+
+.proj-heading {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  /* color: #ec4899; */
+  color: #5D0F36;
+  margin-bottom: 50px;
+}
+
+.project-card {
+  width: 270px;
+  height: 280px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #193b6a;;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 20px rgba(236, 72, 153, 0.08);
+ padding-top: 10px;
+ gap: 30px;
+}
+
+.project-icon {
+  height: 120px;
+  background: linear-gradient(135deg, #ffeef8, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 65px;
+}
+
+.project-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.project-content h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  /* color: #111827; */
+   color: #193b6a;
+  padding-top: 20px;
+  /* padding-bottom: 20px; */
+}
+
+.project-content p {
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.6;
+  padding-top: 20px;
+  /* padding-bottom: 40px; */
+    font-family: 'Poppins', sans-serif;
+}
+
+.slick-dots li button:before {
+  font-size: 15px;
+  /* color: #ec4899; */
+   color: #193b6a;
+   padding-top: 20px;
+}
+.slick-dots li.slick-active button:before {
+  /* color: #ec4899; */
+   color: #193b6a;
+}
+.slick-slide {
+  padding: 0 12px;
+}
+
+.slick-list {
+  margin: 0 -12px;
+}
+@media (max-width: 768px) {
+  .project-card {
+    width: 100%;      /* 🔥 most important */
+    /* height: auto; */
+  }
+   .slick-slide {
+    padding: 0 12px;
+  }
+
+  .slick-list {
+    margin: 0 -12px;
+  }
+}
+
+
+  /* Desktop 
+@media (min-width: 769px) {
+  .slick-slide {
+    padding: 0 16px;
+  }
+
+  .slick-list {
+    margin: 0 -16px;
+  }
+}
+
+/* Mobile 
+@media (max-width: 768px) {
+  .slick-slide {
+    padding: 0 10px;
+  }
+
+  .slick-list {
+    margin: 0 -10px;
+  }
+}
+*/
+

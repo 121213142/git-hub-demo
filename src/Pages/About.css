@@ -1,0 +1,543 @@
+.innovative-about {
+  background: #fff; /* Dark Theme for Premium Look */
+  color: #fff;
+  overflow: hidden;
+  font-family: 'Syne', sans-serif; /* Use a bold font if possible */
+}
+.megha-hero {
+  position: relative;          /* 🔑 required */
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Overlay */
+.megha-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45); /* 🔥 overlay strength */
+  z-index: 1;
+}
+
+/* Hero ke andar jo bhi ho (h1, etc.) */
+.megha-hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+
+/* Section 2: Overlap Layout */
+.experience-overlap {
+  display: flex;
+  padding: 100px 10%;
+  position: relative;
+  height: 600px;
+}
+
+.main-box {
+  background: #111;
+  padding: 80px;
+  width: 60%;
+  border-radius: 40px;
+  border: 1px solid #333;
+}
+
+.side-box {
+  background: #3b82f6;
+  padding: 50px;
+  width: 35%;
+  position: absolute;
+  right: 10%;
+  bottom: 50px;
+  border-radius: 40px;
+  color: #000;
+}
+
+.icon-circle {
+  width: 80px; height: 80px; background: #3b82f6; color: #000;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 30px; margin-bottom: 30px;
+}
+
+
+
+/* ================= ABOUT ROOTS SECTION ================= */
+
+.about-roots {
+  padding: 100px 7%;
+  background: #ffffff;
+}
+
+.about-wrapper {
+  padding-top: 20px;
+ display: flex;
+  gap: 60px;
+  align-items: stretch; 
+}
+
+/* ================= LEFT IMAGE COLLAGE ================= */
+
+/* LEFT IMAGE COLLAGE CONTAINER */
+.about-images {
+  position: relative;
+  width: 45%;
+       /* 🔑 empty space fix */
+}
+
+/* COMMON IMAGE STYLE */
+.about-images .img {
+  position: absolute;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* BIG IMAGE (ANCHOR) */
+.about-images .big {
+  width: 65%;
+  height: 70%;
+  top: 0;
+  left: 0;
+}
+
+/* MEDIUM IMAGE – TOP RIGHT */
+.about-images .medium.one {
+  width: 34%;
+  height: 32%;
+  top: 0;
+  right: 0;
+}
+
+/* MEDIUM IMAGE – BOTTOM LEFT */
+.about-images .medium.two {
+  width: 64%;
+  height: 36%;
+  bottom: 0;
+  left: 0;
+}
+
+/* SMALL IMAGE – CENTER RIGHT */
+.about-images .small.one {
+  width: 34%;
+  height: 32%;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+/* SMALL IMAGE – BOTTOM RIGHT */
+.about-images .small.two {
+  width: 36%;
+  height: 34%;
+  bottom: 0;
+  right: 0%;
+}
+
+/* ================= RIGHT CONTENT ================= */
+
+.about-content {
+  width: 55%;
+}
+
+.about-content h2 {
+  font-size: 38px;
+  margin-bottom: 18px;
+  color: #193b6a;
+  font-weight: 700;
+  font-family: 'Roboto', sans-serif;
+
+}
+
+.about-content p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #4b5563;
+  margin-bottom: 14px;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+/* ================= BELIEFS ================= */
+
+.belief-title {
+  margin-top: 36px;
+  font-size: 26px;
+  color: #5D0F36;;
+  font-weight: 600;
+  font-family: 'Roboto', sans-serif;
+
+}
+
+.belief-grid {
+  margin-top: 26px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.belief-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.belief-item span {
+  font-size: 34px;
+  line-height: 1;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+.belief-item h4 {
+  font-size: 18px;
+  margin-bottom: 4px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  color: #193b6a;
+}
+
+.belief-item p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #4b5563;
+  margin-bottom: 14px;
+  font-family: 'Poppins', sans-serif;
+
+
+}
+
+
+.roots-heading {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #193b6a;
+  letter-spacing: 0.5px;
+  font-family: 'Roboto', sans-serif;
+  
+}
+
+.roots-heading span {
+  color: #5D0F36; /* yellow / brand color */
+  font-family: 'Roboto', sans-serif;
+}
+
+
+.hows-roots {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px 20px;
+  text-align: center;
+}
+
+.hows-roots h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #193b6a;
+   font-family: 'Roboto', sans-serif;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 0px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.step {
+  display: flex;
+  /* align-items: center; */
+  gap: 20px;
+   align-items: flex-start;
+}
+
+/* Left Right Control */
+.step.left {
+  flex-direction: row;
+}
+
+.step.right {
+  flex-direction: row-reverse;
+}
+
+/* Image */
+.step-img img {
+  width: 520px;
+  max-width: 100%;
+  border-radius: 16px;
+  object-fit: cover;       /* Isse image stretch nahi hogi aur container mein fit ho jayegi */
+    /* border-radius: 12px; */
+    display: block;
+}
+
+/* Sirf dusri step wali image ko target karne ke liye 
+.step:nth-child(2) .step-img img {
+    width: 100%;            /* Width poori cover kare 
+    height: 320px;          /* Height ko pehli image ke barabar set karein 
+    object-fit: cover;      /* Isse extra white space hat jayega aur image fit ho jayegi 
+    object-position: center; /* Image ka main part center mein rahega 
+    display: block;
+    padding-bottom: 20px;
+}
+*/
+/* Optional: Agar image ke container mein background hai toh use saaf karne ke liye 
+.step:nth-child(2) .step-img {
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+} */
+
+.img-left {
+  transform: translateX(-50px);
+}
+
+.img-right {
+  transform: translateX(50px);
+}
+
+/* Content */
+.step-content {
+  text-align: left;
+  max-width: 500px;
+  /* padding-top: 20px; */
+}
+
+.step-content h3 {
+  font-size: 26px;
+  /* margin-bottom: 29px; */
+  color: #111;
+  margin-top: 0;
+   color: #5D0F36; /* yellow / brand color */
+  font-family: 'Roboto', sans-serif;
+   margin-bottom: 10px;
+}
+
+.step-content p {
+  color: #555;
+  line-height: 1.6;
+  font-family: 'Poppins', sans-serif;;
+   margin-top: 0;
+}
+
+.double-line {
+display: inline-flex;
+  align-items: center;
+  gap: 10px;        
+}
+
+/* Left & Right container */
+.double-line::before,
+.double-line::after {
+  content: "";
+  width: 48px;               /* line length (OUR TEAM jaisi) */
+  height: 5px;               /* total height (important) */
+  background: linear-gradient(
+    to bottom,
+    #193b6a 0px,
+    #193b6a 1.5px,           /* first thin line */
+    transparent 1.5px,
+    transparent 3.5px,       /* gap between lines */
+    #193b6a 3.5px,
+    #193b6a 5px       
+  );
+}
+
+.team-container {
+  padding: 20px 20px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  background-color: #fff;
+}
+
+.team-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 50px;
+  color: #000;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.team-card {
+  background: #fff;
+  padding: 40px 20px;
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Soft shadow for the card */
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+}
+
+.image-wrapper {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid #f8f9fa; /* Light border around image */
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.member-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #000;
+}
+
+.member-designation {
+  font-size: 1rem;
+  color: #778899;
+  margin-bottom: 20px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.social-icons i {
+  background: #3b5998; /* Example color */
+  color: white;
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* --- Responsive Styles --- */
+
+/* Tablets ke liye (max-width: 992px) */
+@media (max-width: 992px) {
+  .team-title {
+    font-size: 2rem;
+  }
+  .team-grid {
+    gap: 20px;
+  }
+  .team-card {
+    width: 45%; /* Ek row mein 2 cards dikhenge */
+  }
+}
+
+/* Mobile Phones ke liye (max-width: 768px) */
+@media (max-width: 768px) {
+  .team-title {
+    font-size: 1.6rem;
+    padding: 0 10px;
+  }
+
+  .team-grid {
+    flex-direction: column; /* Cards ek ke niche ek aayenge */
+    align-items: center;
+  }
+
+  .team-card {
+    width: 90%; /* Mobile screen ki width ke hisaab se */
+    padding: 30px 15px;
+  }
+
+  .image-wrapper {
+    width: 150px;
+    height: 150px;
+  }
+}
+/* Mobile */
+@media (max-width: 768px) {
+  .step,
+  .step.left,
+  .step.right {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .step-content {
+    text-align: center;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .roots-heading {
+    font-size: 30px;
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .works-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .about-wrapper {
+    flex-direction: column;
+  }
+
+  .about-images,
+  .about-content {
+    width: 100%;
+  }
+
+  .about-images {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .belief-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-images {
+    min-height: 360px;
+  }
+
+  .about-content h2 {
+    font-size: 30px;
+  }
+}
+
+
+/* Responsive */
+@media (max-width: 991px) {
+  .statement-content h1 { font-size: 3rem; }
+  .experience-overlap { flex-direction: column; height: auto; }
+  .main-box, .side-box { width: 100%; position: static; margin-bottom: 20px; }
+  .pillar-item { flex-direction: column; align-items: flex-start; gap: 20px; }
+}

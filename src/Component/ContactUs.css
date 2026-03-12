@@ -1,0 +1,209 @@
+
+/* contact-container-card */
+
+:root {
+  --navy: #1d3557;
+  --pink: #800f2f;
+}
+
+.contact-main-wrapper {
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Naya Text Style */
+.sub-heading-description {
+  font-size: 15px;
+  color: var(--text-gray);
+  line-height: 1.6;
+  max-width: 330px; /* Taaki image se door rahe */
+  padding-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+
+}
+.contact-container-card {
+  display: flex;
+  background: white;
+  width: 100%;
+  max-width: 1400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+  overflow: hidden;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.contact-left-box {
+  flex: 1.2;
+  padding: 60px;
+  position: relative;
+  min-height: 550px; /* Thodi height di hai taaki image ko space mile */
+}
+
+.contact-right-box {
+  flex: 1;
+  padding: 60px;
+  border-left: 1px solid #f1f1f1;
+}
+
+.heading-text {
+  color: var(--pink);
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 10;
+}
+
+/* Icons Section */
+.contact-info-list {
+  width: fit-content;    /* Isse background line sirf text tak rahegi */
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+  z-index: 10; /* Taaki icons image ke upar dikhein */
+  font-family: 'Poppins', sans-serif;
+
+}
+
+
+/* --- Input & Textarea Hover/Focus --- */
+.contact-input, .contact-textarea {
+  transition: all 0.3s ease; /* Sabhi changes ko smooth banane ke liye */
+  border: 1px solid #e5e7eb;
+}
+
+.contact-input:hover, .contact-textarea:hover {
+  border-color: var(--navy); /* Hover pe border navy hogi */
+  background-color: #ffffff;
+}
+
+.contact-input:focus, .contact-textarea:focus {
+  border-color: var(--pink);
+  box-shadow: 0 0 0 4px rgba(128, 15, 47, 0.1); /* Halka pink glow */
+  background-color: #ffffff;
+}
+
+/* --- Info Row & Icon Hover --- */
+.info-row {
+  padding: 8px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.info-row:hover {
+  background-color: #f8fafc; /* Halka gray background aayega */
+  /* transform: translateX(5px);  */
+}
+
+.info-row:hover .icon-wrapper {
+  background-color: var(--pink); /* Icon ka color Navy se Pink ho jayega */
+  transform: scale(1.1); /* Icon thoda bada hoga */
+}
+
+/* --- Button Hover --- */
+.send-btn {
+  transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+  background-color: #172554; 
+  transform: translateY(-3px); /* Button upar uthega */
+  box-shadow: 0 10px 20px rgba(29, 53, 87, 0.2);
+}
+
+.send-btn:active {
+  transform: translateY(-1px); /* Click karne pe dabne ka feel */
+}
+
+/* --- Select Field Hover --- */
+.select-field:hover {
+  cursor: pointer;
+  border-color: var(--navy);
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.navy-bg { background-color: var(--navy); }
+.navy-text { color: var(--navy); }
+.pink-text { color: var(--pink); }
+
+.label { font-size: 14px; font-weight: 600; margin: 0; }
+.value { font-size: 13px; color: #555; margin: 0; }
+
+/* .working-hours-card {
+  background-color: #eff6ff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+} */
+
+/* Image Shifted to Top-Right */
+.support-img-container {
+  position: absolute;
+  top: 2px;      /* Image ko upar se 50px niche rakha hai */
+  right: 20px;    /* Right side mein chipkaya hai */
+  width: 250px;
+  z-index: 1;
+}
+
+.support-img-container img {
+  width: 100%;
+  height: auto;
+  opacity: 0.9;
+}
+
+/* Form Styles */
+.contact-input, .contact-textarea {
+  width: 100%;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+.contact-textarea { height: 120px; resize: none; }
+
+.button-group { display: flex; justify-content: flex-end; }
+
+.send-btn {
+  background-color: var(--navy);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .contact-container-card { flex-direction: column; }
+  .support-img-container { width: 150px; top: 20px; opacity: 0.3; }
+}

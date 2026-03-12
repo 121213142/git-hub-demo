@@ -1,0 +1,110 @@
+.techSection {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.techTitle {
+/* font-family: "Georgia", "Times New Roman", serif; */
+font-family: Our Lexend;
+font-style: normal;
+font-weight: 600;
+font-size: 32px;
+/* color: #3a3a3a;  */
+   color: #5D0F36; 
+/* color:    rgb(30, 37, 91); */
+/* color: #BA1C85; */
+
+margin-bottom: 8px;
+padding-top: 20px;
+
+}
+
+.techSubtitle {
+  color: #555;
+  margin-bottom: 30px;
+  font-size: 18px;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+   "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   /* font-family:  Lexend, sans-serif; */
+  font-weight: 400;
+  padding-top: 10px;
+}
+
+.tabButtons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  padding-top: 20px;
+}
+
+.tabBtn {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  /* background: #7c3aed; */
+  /* background-color: #ec4899;   */
+   /* background-color:#6366f1; */
+    /* background-color: rgb(30, 37, 91); */
+  background-color:   rgb(8, 85, 116);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.tabBtn.active,
+.tabBtn:hover {
+  background: #14b8a6; 
+  /* background-color: #5b5cff; */
+}
+
+.tabContent {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  animation: fade 0.5s ease;
+  padding-top: 30px;
+}
+
+.techCard {
+  background: #fff;
+  width: 230px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgb(232, 222, 223);
+  transition: 0.3s ease;
+}
+.techCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.techCard img {
+  width: 90px;          /* SAME SIZE for all */
+  height: 90px;         /* SAME SIZE for all */
+  object-fit: contain;  /* fit without stretching */
+  display: block;
+  margin: auto;
+}
+
+.techCard p {
+  margin-top: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.reveal-left {
+  overflow-x: visible !important;
+}

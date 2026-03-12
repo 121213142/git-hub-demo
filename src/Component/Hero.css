@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= HERO INNER ================= */
+.hero-inner {
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 50px 24px;
+  display: flex;
+  flex-direction: row;        
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  text-align: left;           
+}
+
+/* ================= CONTENT ================= */
+.hero-content {
+  max-width: 760px;
+  flex: 1;                    
+  text-align: left;      
+  /* transform: translateX(-40px);   */
+  padding: 20px 0;   
+}
+
+.badge {
+  font-size: 40px;
+  font-weight: 500;
+  color: #5D0F36;
+  margin-bottom: 16px;
+  display: inline-block;
+  /* transform: translateX(20px); */
+  font-family: Lexend, sans-serif;
+  margin-left: 70px;
+}
+
+.hero-content h1 {
+  color: #434343;
+  letter-spacing: -.05em;
+  margin-bottom: 30px;
+  font-family: Lexend, sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  /* transform: translateX(-50px); */
+}
+
+.hero-content .highlight {
+  color: rgb(8, 85, 116);
+  font-family: Lexend, sans-serif;
+}
+
+.hero-content p {
+  font-size: 18px;
+  color: #4b5563;
+  font-weight: 500;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  /* transform: translateX(-60px); */
+}
+
+/* ================= BUTTONS ================= */
+.hero-actions {
+  display: flex;              
+  gap: 16px;                  
+  margin-top: 24px;
+  justify-content: flex-start;
+  /* margin-right: 50px; */
+}
+
+.hero-actions button {
+  background: rgb(8, 85, 116);
+  color: white;
+  border: none;
+  padding: 16px 22px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.hero-actions button:hover {
+  background: #67e8f9;
+  color: #022c22;
+  transform: translateY(-1px);
+}
+
+/* ================= SLIDER ================= */
+.hero-slider {
+  flex: 1;                     
+  position: relative;
+  height: 420px;
+  display: flex;
+  justify-content: flex-end;   
+  align-items: center;
+}
+
+.slide {
+  position: absolute;
+  width: 420px;
+  opacity: 0;
+  transform: translateX(40px) scale(0.95);
+  transition: 0.6s ease;
+  right: 0;                    
+}
+
+.slide.active {
+  opacity: 1;
+  transform: translateX(0) scale(1);
+}
+
+/* ================= RESPONSIVE FIXES ================= */
+/* ============================================================
+   RESPONSIVE FIX (Tab & Mobile) - No Style Changes
+   ============================================================ */
+
+@media (max-width: 991px) {
+  /* 1. Container ko stack karein */
+  .hero-inner {
+    flex-direction: column !important; 
+    align-items: center !important;
+    text-align: center !important;
+    padding: 40px 20px !important;
+    gap: 0 !important; 
+  }
+
+  /* 2. Slider (Image) Section Fix */
+  .hero-slider {
+    order: 1 !important;        /* Image ko upar laya */
+    width: 100% !important;
+    height: 350px !important;   /* 🔑 Important: Isse overlap band hoga */
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    position: relative !important;
+    margin-bottom: 20px !important; /* Text se gap banane ke liye */
+    transform: none !important;
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  .slide {
+    width: 280px !important;    /* Image size mobile ke liye */
+    height: auto !important;
+    left: 50% !important;       /* 🔑 Horizontally center */
+    right: auto !important;
+    transform: translateX(-50%) scale(1) !important;
+    position: absolute !important;
+    opacity: 0;
+  }
+
+  .slide.active {
+    opacity: 1;
+    transform: translateX(-50%) scale(1.05) !important;
+  }
+
+  /* 3. Content (Text) Section Fix */
+  .hero-content {
+    order: 2 !important;        /* Text ko image ke niche laya */
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important; /* 🔑 Center alignment */
+    transform: none !important;     /* Purana negative shift hataya */
+    padding: 0 !important;
+  }
+
+  /* Text elements centering without style change */
+   .badge{
+    padding-top: 70px;
+   }
+  .badge, 
+  .hero-content h1, 
+  .hero-content p,
+  .hero-subtitle p {
+    transform: none !important;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    width: 100% !important;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem !important; /* Tab/Mobile ke liye size adjust */
+    margin-bottom: 15px !important;
+  }
+
+  /* Buttons centering */
+  .hero-actions {
+    justify-content: center !important;
+    width: 100% !important;
+    margin-top: 20px !important;
+    transform: none !important;
+  }
+}
+
+/* Very Small Phones */
+@media (max-width: 500px) {
+  .hero-slider { height: 280px !important; }
+  .slide { width: 240px !important; }
+  .hero-content h1 { font-size: 1.8rem !important; }
+  .hero-actions { flex-direction: column !important; align-items: center !important; }
+  .hero-actions button { width: 100% !important; max-width: 280px !important; }
+}

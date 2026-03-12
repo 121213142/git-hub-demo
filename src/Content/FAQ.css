@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  font-family: "Sofia Sans", sans-serif;
+}
+
+.faq-wrapper {
+  width: 90vw;
+  margin: 60px auto;
+  padding: 60px 0;
+  background: #F6F6F6;
+  border-radius: 32px;
+   
+}
+
+.faq-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 900;
+  color: #5D0F36;
+  margin-bottom: 40px;
+  letter-spacing: -0.3px;
+}
+
+.faq-container {
+  width: 75vw;
+  max-width: 950px;
+  margin: auto;
+  gap: 25px ;
+  /* grid-template-columns: repeat(2, 1fr); */
+   display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 👉 yahi property columns banayegi */
+  /* gap: 12px 20px; */
+  column-gap: 100px;
+ 
+}
+
+.faq-card {
+  background: #ffffff;
+  /* border: 1px solid #DFE2E6; */
+  border-radius: 10px;
+  padding: 18px 22px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.faq-card.active {
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  border-color: #EC4899;
+}
+
+.faq-question {
+  /* font-size: 18px;
+  font-weight: 500;
+  color: #051019;
+  letter-spacing: -0.3px;
+  line-height: 1.25;
+  margin: 0; */
+  /* font-family: "Sofia Sans", sans-serif; */
+  /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #0a131a;
+  letter-spacing: -0.3px;
+  line-height: 1.25;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  max-width: 500px;
+}
+
+.faq-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.arrow {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid #E6E8EC;
+  background: #fafafa;
+  /* color: #EC4899;; */
+    color: #193b6a;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.25s ease;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+  background: #EC4899;
+  color: #ffffff;
+  border-color: #EC4899;
+}
+
+.faq-answer {
+  font-size: 15px;
+  color: #495157;
+  line-height: 1.45;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #EAEAEA;
+  letter-spacing: -0.2px;
+  opacity: 0.9;
+  animation: slideDown .25s ease;
+  /* font-family: 'Times New Roman', Times, serif; */
+  /* font-family: Our Lexend; */
+    font-family: 'Poppins', sans-serif;
+
+  font-style: normal;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 768px) {
+
+  .faq-wrapper {
+    width: 95vw;
+    padding: 40px 16px;
+  }
+
+  .faq-container {
+    width: 100%;
+    grid-template-columns: 1fr;   /* ⭐ 2 column → 1 column */
+    column-gap: 0;
+    row-gap: 16px;
+  }
+
+  .faq-card {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .faq-question {
+    max-width: 100%;              /* ⭐ text squeeze fix */
+    font-size: 0.95rem;
+  }
+
+  .faq-answer {
+    font-size: 14px;
+    width: 100%;
+  }
+}

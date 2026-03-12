@@ -1,0 +1,60 @@
+.first-hero {
+  height: 100vh;
+   /* background-image: url("../assets/roots.jpg");   */
+    background-image: url("../assets/FirstHero.webp");   
+    /* background-image: url("../assets/Hero.avif");  */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+ /* background-color:   #ec4899;   */
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+  position: relative;
+}
+
+.first-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* background: rgba(0, 0, 0, 0.55); */
+}
+
+.first-hero-content {
+  position: relative;
+  max-width: 620px;
+  color: #fff;
+}
+
+.first-hero-content h1 {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+   font-family: satoshi, sans-serif;
+}
+
+.first-hero-content h1 span {
+  /* color: #5b5cff; */
+   color: #193b6a;
+   /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+   font-family:  Lexend, sans-serif;
+}
+
+.first-hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #e5e5e5;
+}
+
+@media (max-width: 768px) {
+  .first-hero {
+    padding: 0 24px;
+    text-align: center;
+  }
+
+  .first-hero-content h1 {
+    font-size: 36px;
+  }
+}

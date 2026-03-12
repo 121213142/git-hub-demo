@@ -1,0 +1,575 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+
+
+.careers-hero {
+  position: relative;          /* 🔑 required */
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Overlay */
+.careers-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45); /* 🔥 overlay strength */
+  z-index: 1;
+}
+
+/* Hero ke andar jo bhi ho (h1, etc.) */
+.careers-hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+
+.life-at-roots {
+  padding: 80px 8%;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.life-at-roots h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #5D0F36;
+}
+
+.life-at-roots p {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  color: #555;
+   font-family: 'Poppins', sans-serif;
+}
+
+/* --- CARD STYLING --- */
+
+.life-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.life-cards .card {
+  background: #fff;
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.life-cards .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+  border-bottom: 3px solid #007bff; /* Highlight on hover */
+}
+
+.card-icon {
+  color: #193b6a;
+  margin-bottom: 18px;
+  width: 52px;
+  height: 52px;
+}
+
+.life-cards .card h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #5D0F36;
+}
+
+.life-cards .card p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.6;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+}
+
+.current-openings {
+  padding: 80px 8%;
+  background-color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.section-title {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #5D0F36;;
+  text-align: center; /* Double check for centering */
+  width: 100%;
+  font-family: 'Roboto', sans-serif;
+}
+.section-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+   font-family: 'Poppins', sans-serif;
+}
+
+.job-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.job-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 30px;
+  background: #fdfdfd;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.job-card:hover {
+  border-color: #007bff;
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.1);
+  transform: scale(1.01);
+}
+
+.job-info h3 {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  color: #1a1a1a;
+  text-align: left;
+  color:#193b6a;
+}
+
+.job-meta {
+  display: flex;
+  gap: 20px;
+  color: #777;
+  font-size: 14px;
+}
+
+.job-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.apply-btn {
+  background-color: #193b6a;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.apply-btn:hover {
+  background-color: #0056b3;
+}
+
+
+.hiring-process {
+  padding: 80px 8%;
+  background-color: #fdfdfd;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  margin-top: 50px;
+  position: relative;
+}
+
+.process-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Step Number Styling */
+.step-number {
+  font-size: 60px;
+  font-weight: 800;
+  color: rgba(0, 123, 255, 0.08); /* Very light blue background text */
+  position: absolute;
+  top: -20px;
+  z-index: 1;
+}
+
+.step-icon-box {
+  background: #ffffff;
+  color: #007bff;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+  border: 1px solid #eee;
+}
+
+.process-step h3 {
+  font-size: 20px;
+  
+  margin-bottom: 12px;
+  font-weight: 600;
+   color:#193b6a;
+}
+
+.process-step p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  max-width: 200px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.benefits {
+  padding: 5px 8%;
+  background-color: #ffffff;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.benefit-card {
+  padding: 40px 45px;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  text-align: left; /* Left aligned text professional lagta hai icons ke saath */
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border-color: #007bff;
+}
+
+.benefit-icon {
+  width: 60px;
+  height: 60px;
+  background: #eff6ff; /* Light blue background */
+  color: #193b6a;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  font-size: 50px;
+}
+
+.benefit-card h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 12px;
+
+   color:#5D0F36;
+}
+
+.benefit-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Container spacing for all sections */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hiring-zigzag {
+  padding: 50px 8%;
+  background-color: #ffffff;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+.zigzag-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 100px; /* Space between steps */
+  gap: 60px;
+}
+
+/* Row reverse for alternating effect */
+.zigzag-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.zigzag-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.zigzag-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 24px; /* Soft rounded corners as seen in your reference */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.zigzag-text {
+  flex: 1;
+  text-align: left;
+font-family: 'Poppins', sans-serif;
+}
+
+.step-count {
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.zigzag-text h3 {
+  font-size: 32px;
+  color: #193b6a;
+  margin-bottom: 15px;
+  font-weight: 700;
+    font-family:  Lexend, sans-serif;
+}
+
+.zigzag-text p {
+  font-size: 17px;
+  color: #555;
+  line-height: 1.7;
+   font-family: 'Poppins', sans-serif;
+}
+/* ============================================================
+   APPLICATION MODAL & FORM STYLING 
+   ============================================================ */
+
+/* 1. Background Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.8); /* Dark Slate Background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999; /* Isse form sabse upar dikhega */
+  padding: 20px;
+  backdrop-filter: blur(8px); /* Blur effect for premium look */
+}
+
+/* 2. Modal Content Box */
+.modal-content {
+  background: #ffffff;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 24px;
+  padding: 40px;
+  position: relative;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  animation: modalSlideUp 0.4s ease-out;
+  max-height: 90vh;
+  overflow-y: auto; /* Agar screen choti ho toh scroll ho jaye */
+}
+
+@keyframes modalSlideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 3. Close Button */
+.close-modal {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  font-size: 32px;
+  background: none;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  transition: color 0.2s;
+  line-height: 1;
+}
+
+.close-modal:hover {
+  color: #ef4444; /* Red on hover */
+}
+
+/* 4. Form Layout */
+.modal-content h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  color: #1e293b;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.apply-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Grid for 2 columns */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #193b6a; /* Theme Color */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-group input {
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  background: #f8fafc;
+}
+
+.form-group input:focus {
+  border-color: #007bff;
+  background: #fff;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.1);
+}
+
+/* Resume Upload Box */
+.file-input-wrapper {
+  border: 2px dashed #cbd5e0;
+  padding: 15px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  text-align: center;
+  transition: border-color 0.3s;
+}
+
+.file-input-wrapper:hover {
+  border-color: #007bff;
+}
+
+/* 5. Submit Button */
+.submit-btn {
+  background: linear-gradient(135deg, #193b6a 0%, #007bff 100%);
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 123, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .modal-content {
+    padding: 25px;
+  }
+}
+/* Mobile Responsive */
+@media (max-width: 992px) {
+  .zigzag-row, .zigzag-row.reverse {
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 60px;
+    gap: 30px;
+  }
+  
+  .zigzag-text {
+    text-align: center;
+  }
+}
+/* Responsive arrow or line effect can be added here for desktop */
+@media (min-width: 1024px) {
+  .process-step:not(:last-child)::after {
+    content: "→";
+    position: absolute;
+    right: -25px;
+    top: 40px;
+    font-size: 24px;
+    color: #ddd;
+  }
+}
+
+@media (max-width: 768px) {
+  .process-grid {
+    gap: 60px;
+  }
+}
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .job-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  
+  .job-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .apply-btn {
+    width: 100%;
+  }
+}
